@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CPA Foundation: MCQ Practice Portal Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme"> <header>
+        <div class="header-top">
+            <h1>🎯 CPA Australia: Business Finance</h1>
+            <button id="theme-toggle-btn" class="theme-btn">🌙 Dark Mode</button>
+        </div>
+        <p>Practice Portal Simulator</p>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Select Module</h2>
+            <ul id="module-menu-list">
+                </ul>
+        </aside>
+
+        <main class="content-area">
+            
+            <section id="dashboard-view" class="view active">
+                <h2>Welcome to your Exam Center</h2>
+                <p class="subtitle-text">Select a module to generate a randomized practice environment.</p>
+                
+                <div class="global-stats-banner">
+                    <div class="stat-card">
+                        <span class="stat-label">Total Completed Runs</span>
+                        <span id="global-modules-completed" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Overall Avg Score</span>
+                        <span id="global-average-percent" class="stat-value">0%</span>
+                    </div>
+                </div>
+
+                <div class="score-board-wrapper">
+                    <div class="history-header-row">
+                        <h3>📜 All Attempt Logs & Comparisons</h3>
+                        <button id="reset-history-action" class="action-btn btn-danger btn-sm">Clear All Logs</button>
+                    </div>
+                    
+                    <div class="table-responsive-container">
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Module Section</th>
+                                    <th style="text-align: center;">Score</th>
+                                    <th style="text-align: center;">Percentage</th>
+                                    <th style="text-align: center;">Date & Time</th>
+                                    <th style="text-align: center;">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tracker-tbody-rows">
+                                </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section id="quiz-view" class="view">
+                <div class="score-box">
+                    <div>
+                        <h3 id="quiz-module-headline" style="margin: 0; font-size: 1.1rem;">Module Header</h3>
+                        <span id="live-running-counter" style="font-size: 0.85rem; opacity: 0.8;">Questions Loaded</span>
+                    </div>
+                        <button id="quick-exit-quiz-btn" class="action-btn btn-secondary btn-sm" style="width: auto; margin: 0;">🏠 Exit to Main</button>
+                    </div>
+    
+                    <div id="questions-injection-container"></div>
+    
+                    <div class="action-dock">
+                    <button id="submit-exam-action" class="action-btn btn-success">Submit Exam Paper</button>
+                    <button id="abort-exam-action" class="action-btn btn-secondary">Discard & Leave</button>
+                </div>
+            </section>
+
+            <section id="results-view" class="view">
+                <h2>Exam Results Analysis</h2>
+                <div id="analytics-summary-box"></div>
+                <div id="detailed-audit-review-cards"></div>
+                
+                <button id="close-results-action" class="action-btn btn-primary full-width-mobile">Return to Dashboard</button>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
